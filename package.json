@@ -1,0 +1,15 @@
+{
+  "name": "intro_nightwatch",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "nightwatch --config nightwatch.conf.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "chromedriver": "^138.0.5",
+    "nightwatch": "^3.12.2"
+  }
+}
